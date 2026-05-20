@@ -3,13 +3,13 @@
   "id": "customlan",
   "version": "${version}",
 
-  "name": "Custom LAN",
-  "description": "Gives you more control over your integrated server through the Open to LAN menu.",
-  "authors": ["DimiDimit"],
+  "name": "NoobLan",
+  "description": "NoobLan — bản fork của Custom-LAN với giao diện hỗ trợ tiếng Việt.",
+  "authors": ["DimiDimit", "Noob_Demon"],
   "contact": {
-    "homepage": "https://modrinth.com/mod/custom-lan",
-    "sources": "https://github.com/DimiDimit/Custom-LAN",
-    "issues": "https://github.com/DimiDimit/Custom-LAN/issues"
+    "homepage": "https://github.com/noobd3mon/NoobLan",
+    "sources": "https://github.com/noobd3mon/NoobLan",
+    "issues": "https://github.com/noobd3mon/NoobLan/issues"
   },
 
   "license": "MIT",

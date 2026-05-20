@@ -1,3 +1,11 @@
+# NoobLan (Custom LAN fork)
+
+> **NoobLan** là bản fork của [Custom-LAN](https://github.com/DimiDimit/Custom-LAN) bởi **Noob_Demon**, bổ sung **giao diện tiếng Việt** (`vi_vn`). Toàn bộ tính năng giữ nguyên như upstream; chọn ngôn ngữ trong **Options → Language → Tiếng Việt** sau khi cài mod để thấy GUI Edit LAN bằng tiếng Việt.
+>
+> Tác giả gốc: [DimiDimit](https://github.com/DimiDimit). Đồng tác giả bản fork: **Noob_Demon**. Giấy phép: **MIT** (xem [`LICENSE`](LICENSE)).
+
+---
+
 # Custom LAN
 ![Screenshot of Custom LAN](docs/open_to_lan_screen.png)
 A **Fabric** mod that allows you to:

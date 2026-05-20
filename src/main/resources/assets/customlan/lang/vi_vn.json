@@ -1,0 +1,46 @@
+{
+  "argument.gameMode.invalid": "Chế độ chơi không hợp lệ hoặc không xác định: '%s'",
+  "argument.tunnel.invalid": "Tunnel không hợp lệ hoặc không xác định: '%s'",
+
+  "commands.publish.started.customlan": "Đã mở thế giới LAN trên cổng %s với MOTD: %s",
+  "commands.publish.started.customlan.tunnel": "Đã mở thế giới LAN trên cổng %s qua tunnel %s với MOTD: %s",
+  "commands.publish.failed.stop": "Không thể dừng máy chủ LAN",
+  "commands.publish.failed.not_started": "Máy chủ LAN chưa được mở",
+  "commands.publish.failed.port_change": "Không thể đổi cổng, vẫn đang lắng nghe trên cổng %s",
+  "commands.publish.failed.tunnel.ngrok": "Không thể khởi động tunnel ngrok",
+  "commands.publish.failed.tunnel.ngrok.stop": "Không thể dừng tunnel ngrok",
+  "commands.publish.failed.tunnel.ngrok.noAuthtoken": "Chưa thiết lập Authtoken! Lấy mã tại %s và thêm vào phần cấu hình.",
+  "commands.publish.saved": "Đã lưu cài đặt LAN với cổng %s và MOTD: %s",
+  "commands.publish.saved.tunnel": "Đã lưu cài đặt LAN với cổng %s qua tunnel %s và MOTD: %s",
+  "commands.publish.stopped": "Đã dừng máy chủ LAN",
+  "commands.ban.failed.host": "Không có gì thay đổi. Bạn không thể cấm chủ máy chủ",
+  "commands.banip.failed.host": "Không có gì thay đổi. Bạn không thể cấm IP của chủ máy chủ",
+  "commands.whitelist.add.failed.host": "Bạn không thể thêm chủ máy chủ vào danh sách trắng",
+
+  "menu.editLan": "Chỉnh sửa LAN",
+
+  "lanServer.explanation": "Để cho phép/cấm một người chơi (kể cả bản thân bạn) dùng lệnh, hãy dùng /op và /deop.\nMẹo: Cách này vẫn hoạt động dù bạn chưa mở LAN!\nBạn cũng có thể cấm hoặc thêm vào danh sách trắng bằng các lệnh tương ứng.",
+  "lanServer.perWorld": "Theo thế giới",
+  "lanServer.global": "Toàn cục",
+  "lanServer.system": "Hệ thống",
+  "lanServer.load": "Tải",
+  "lanServer.load.system": "Tải cài đặt hệ thống",
+  "lanServer.clear": "Xoá",
+  "lanServer.clear.perWorld.question": "Bạn có chắc muốn xoá cài đặt đã lưu cho thế giới này không?",
+  "lanServer.clear.global.question": "Bạn có chắc muốn xoá cài đặt toàn cục không?",
+  "lanServer.save": "Lưu",
+  "lanServer.stop": "Dừng",
+  "lanServer.onlineMode": "Chế độ trực tuyến",
+  "lanServer.pvpEnabled": "PvP",
+  "lanServer.tunnel": "Tunnel",
+  "lanServer.maxPlayers": "Số người chơi tối đa",
+  "lanServer.maxPlayers.invalid": "Số người chơi không hợp lệ.\nVui lòng nhập một số lớn hơn %s.",
+  "lanServer.motd": "MOTD",
+  "lanServer.motd.description": "Bạn có thể dùng dấu (&&) thay cho ký tự § để nhập mã định dạng (gõ hai dấu && liên tiếp để hiển thị một dấu & thật sự).\nCác biến sau sẽ được thay thế:\n$${username} - tên người chủ máy chủ (${username})\n$${world} - tên thế giới (${world})",
+
+  "customlan.tunnel.none": "Không có",
+  "customlan.tunnel.ngrok": "ngrok",
+
+  "text.autoconfig.customlan.title": "Tuỳ chọn Custom LAN",
+  "text.autoconfig.customlan.option.ngrokAuthtoken": "Mã Authtoken cho ngrok"
+}
